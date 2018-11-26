@@ -1,0 +1,9 @@
+Welcome to the appDarkDemo wiki!
+
+一 利用window遮罩原理实现简单的夜间模式
+   1.在application中注册registerActivityLifecycleCallbacks回调，在onstart()处理，ondestory()销毁。
+   2.在当前WindowManager添加view,由于开关页面无法相应回调，需要手动处理，单独调用一次即可。
+   3.开关的标记，这里存储在了临时文件，工具类SharedPreferencesHelper
+
+
+
