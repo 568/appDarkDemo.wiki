@@ -4,8 +4,8 @@ Welcome to the appDarkDemo wiki!
    1.在application中注册registerActivityLifecycleCallbacks回调，在onstart()处理，ondestory()销毁。
    2.在当前WindowManager添加view,由于开关页面无法相应回调，需要手动处理，单独调用一次即可。
    3.开关的标记，这里存储在了临时文件，工具类SharedPreferencesHelper
+  !images/tu-1.png! !images/tu-2.png! !images/translation.png!
   
-  <img src=!images/tu-1.png! width=300/> <img src=!images/tu-2.png! width=300/>
 
 
 
