@@ -4,6 +4,16 @@ Welcome to the appDarkDemo wiki!
    1.在application中注册registerActivityLifecycleCallbacks回调，在onstart()处理，ondestory()销毁。
    2.在当前WindowManager添加view,由于开关页面无法相应回调，需要手动处理，单独调用一次即可。
    3.开关的标记，这里存储在了临时文件，工具类SharedPreferencesHelper
+!images/translation.png!
+  !images/tu-1.png! !images/tu-2.png! 
+  
 
 
+
+参考资料
+1.自定义Behavior的艺术探索  
+  博客地址 https://www.jianshu.com/p/f7989a2a3ec2  项目地址 https://github.com/BCsl/UcMainPagerDemo
+2.Behavior实现UC浏览器首页动画效果
+  博客地址 https://blog.csdn.net/huyongl1989/article/details/68938599 
+  项目地址 https://github.com/huyongli/UCMainViewForBehavior
 
